@@ -43,3 +43,6 @@
 .community{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;margin:0 0 18px;color:#e0dbcd;font-size:15px}
 .community a{color:#ebcb91;text-decoration:underline;text-underline-offset:4px}
 .community strong{letter-spacing:.08em;color:#ffe0a4;user-select:all}
+nav .hubBack{color:#efd59d;font-size:14px;text-decoration:none;white-space:nowrap;padding:7px 0}
+nav .hubBack:hover,nav .hubBack:focus-visible{text-decoration:underline}
+@media(max-width:780px){nav button:first-of-type{width:calc(100% - 106px);text-align:left;margin-left:9px}}
